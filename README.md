@@ -59,8 +59,9 @@ smiley.html
     ctx.lineWidth="2";
     ctx.stroke();
 </script>
+</body>
+</html>
 ```
-
 
 ## OUTPUT
 
